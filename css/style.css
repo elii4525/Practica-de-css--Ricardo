@@ -1,0 +1,75 @@
+.logo {
+    width: 100px;
+}
+
+.header {
+    text-align: center;
+}
+
+nav li {
+    display: inline /*Muestra los elementos en línea horizontal*/;
+    padding: 60px /* Crea espacio de 60px alrededor del texto*/;
+    font-size: 25px /* Cambiamos el tamaño del texto*/;
+}
+
+nav a {
+    text-decoration: none;
+    color: black; /*Colocamos un color negro a la letra*/
+}
+
+nav a:hover {
+    text-decoration: underline; /* Cuando la persona pase el mouse en el enlace, se subrayará el texto*/
+}
+
+
+main {
+    background-color: #ffff;
+    color: #000;
+}
+
+.welcome {
+    padding: 20px;
+    background-color: darkblue;
+    text-align: center;
+    color: white;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+.courses {
+    padding: 30px;
+}
+
+p {
+    font-size: 18px; /* Aumenta el tamaño de la letra a 18px*/
+    line-height: 1.4; /* Aumenta el espacio entre líneas a 1.4*/
+}
+
+.welcome h1, .courses h2 {
+    color: #005A9C;
+}
+
+.infoCurso img {
+    width: 225px; /*Ancho de la imagen*/
+    float: left; /*Colocamos la imagen a la izquierda*/
+    margin-right: 30px; /*Hacemos un pequeño espacio a la derecha de las imagenes*/
+}
+
+.infoCurso {
+    overflow: auto; /*Hace que la imagen no se salga del div, sino que este se ajuste a la imagen*/
+    margin-bottom: 30px; /*Da un espacio abajo del div de cada curso*/
+}
+
+.image {
+    width: 600px;
+    border: 2px solid black;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: lightblue;
+}
